@@ -1,2 +1,4 @@
 Contact: mailto:info@ppfhouse.com
 Expires: 2027-11-09T12:00:00Z
+Preferred-Languages: en
+Canonical: https://www.ppfhouse.com/.well-known/security.txt
